@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23 22:40",
-  "total": 2824,
+  "generated": "2026-12-24 13:27",
+  "total": 2825,
   "categories": [
     {
       "categoryID": 1181,
@@ -3876,6 +3876,12 @@
               "categoryID": 8258,
               "parentID": 7302,
               "name": "Електричне простирадло",
+              "children": []
+            },
+            {
+              "categoryID": 10489,
+              "parentID": 7302,
+              "name": "Електричні ковдри",
               "children": []
             },
             {
