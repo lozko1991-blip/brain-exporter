@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30 23:22",
-  "total": 2825,
+  "generated": "2026-12-31 14:01",
+  "total": 2826,
   "categories": [
     {
       "categoryID": 1181,
@@ -2205,6 +2205,12 @@
               "categoryID": 1405,
               "parentID": 1404,
               "name": "Аккумуляторні батареї до ПБЖ",
+              "children": []
+            },
+            {
+              "categoryID": 10490,
+              "parentID": 1404,
+              "name": "Балансири для акумуляторів",
               "children": []
             },
             {
